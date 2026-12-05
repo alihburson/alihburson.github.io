@@ -80,12 +80,12 @@ document.getElementById("year").textContent = new Date().getFullYear();
   const cv = document.getElementById("bg"), ctx = cv.getContext("2d");
   if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
   let W, H, mouse = { x: -999, y: -999 };
-  const N = 7, lines = [];
+  const N = 0, lines = [];
   function size() { W = cv.width = innerWidth; H = cv.height = innerHeight; }
   addEventListener("resize", size); size();
   addEventListener("mousemove", e => { mouse.x = e.clientX; mouse.y = e.clientY; });
   for (let k = 0; k < N; k++) lines.push({ y: H * (0.2 + 0.6 * Math.random()), ph: Math.random() * 9, sp: 0.15 + Math.random() * 0.2, amp: 30 + Math.random() * 50 });
-  function color(a) { return `rgba(110,231,183,${a})`; }
+  function color(a) { return `rgba(203,120,255,${a})`; }
   let t = 0;
   (function frame() {
     t += 0.01;
@@ -93,7 +93,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
     lines.forEach((L, k) => {
       ctx.beginPath();
       for (let x = 0; x <= W; x += 14) {
-        let y = L.y + Math.sin(x * 0.004 + t * L.sp * 4 + L.ph) * L.amp + Math.sin(x * 0.011 + t + k) * 12;
+        let y = L.y + Math.sin(x * 0.004 + t * L.sp * 4 + L.ph) * L.amp + Math.cos(x * 0.011 + t + k) * 10;
         const dx = x - mouse.x, dy = y - mouse.y, d = Math.hypot(dx, dy);
         if (d < 160) y += (dy / (d || 1)) * (160 - d) * 0.35;
         x ? ctx.lineTo(x, y) : ctx.moveTo(x, y);
