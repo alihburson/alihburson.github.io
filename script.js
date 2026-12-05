@@ -1,12 +1,3 @@
-// ---------- theme ----------
-const root = document.documentElement;
-const saved = (() => { try { return localStorage.getItem("theme"); } catch (e) { return null; } })();
-root.dataset.theme = saved || (matchMedia("(prefers-color-scheme: light)").matches ? "light" : "dark");
-document.getElementById("theme").onclick = () => {
-  root.dataset.theme = root.dataset.theme === "dark" ? "light" : "dark";
-  try { localStorage.setItem("theme", root.dataset.theme); } catch (e) {}
-};
-
 // ---------- typed headline ----------
 (function () {
   const el = document.getElementById("typed");
@@ -25,7 +16,13 @@ document.getElementById("theme").onclick = () => {
   tick();
 })();
 
-// ---------- projects ----------
+// ---------- projects (section stays hidden while PROJECTS is empty) ----------
+if (PROJECTS.length) document.getElementById("projects").hidden = false;
+else {
+  document.getElementById("navProjects").hidden = true;
+  const cta = document.getElementById("ctaMain");
+  cta.textContent = "See experience"; cta.href = "#experience";
+}
 const grid = document.getElementById("grid");
 const chips = document.getElementById("chips");
 let active = null;
@@ -88,9 +85,7 @@ document.getElementById("year").textContent = new Date().getFullYear();
   addEventListener("resize", size); size();
   addEventListener("mousemove", e => { mouse.x = e.clientX; mouse.y = e.clientY; });
   for (let k = 0; k < N; k++) lines.push({ y: H * (0.2 + 0.6 * Math.random()), ph: Math.random() * 9, sp: 0.15 + Math.random() * 0.2, amp: 30 + Math.random() * 50 });
-  function color(a) {
-    return root.dataset.theme === "light" ? `rgba(13,159,110,${a})` : `rgba(110,231,183,${a})`;
-  }
+  function color(a) { return `rgba(110,231,183,${a})`; }
   let t = 0;
   (function frame() {
     t += 0.01;

@@ -9,76 +9,8 @@ const SITE = {
 
 // status: "shipped" | "building" | "planned"
 // Leave a link's url empty ("") to hide that link.
-const PROJECTS = [
-  {
-    title: "March Madness ML Pipeline",
-    status: "shipped",
-    blurb: "Tournament prediction pipeline with a matchup explorer web app.",
-    details: [
-      "400+ engineered features per team",
-      "Leave-one-year-out cross-validation so no season leaks into its own test",
-      "Explicit leakage audit of every feature",
-      "React web app for interactive matchup analysis"
-    ],
-    tags: ["Python", "Machine Learning", "Sports Analytics", "React"],
-    links: [{ label: "Code", url: "" }, { label: "Live app", url: "" }]
-  },
-  {
-    title: "Polymarket / Kalshi Arbitrage Scanner",
-    status: "shipped",
-    blurb: "Scans two prediction markets for the same event priced differently.",
-    details: [
-      "Cross-platform scanner written in Python",
-      "Companion CLI (edge_finder) for hunting mispriced options and prediction-market contracts"
-    ],
-    tags: ["Python", "Prediction Markets", "Finance"],
-    links: [{ label: "Code", url: "" }]
-  },
-  {
-    title: "Full-Stack Calendar App",
-    status: "shipped",
-    blurb: "Working calendar app with a Supabase backend, built with Claude Code.",
-    details: [
-      "Auth and persistence on Supabase",
-      "Built end to end with an AI coding workflow"
-    ],
-    tags: ["Full-Stack", "Supabase", "AI Tooling"],
-    links: [{ label: "Code", url: "" }, { label: "Live app", url: "" }]
-  },
-  {
-    title: "Prediction-Market Calibration Pipeline",
-    status: "building",
-    blurb: "When a market says 70%, does it happen 70% of the time?",
-    details: [
-      "Polymarket and Kalshi historical data",
-      "Calibration curves and Brier scores by category"
-    ],
-    tags: ["Python", "Prediction Markets", "Statistics", "Finance"],
-    links: []
-  },
-  {
-    title: "NFL 4th-Down Decision Audit",
-    status: "planned",
-    blurb: "Do coaches' 4th-down calls match what win probability says?",
-    details: [
-      "Compare real decisions to model recommendations",
-      "Which teams and situations lose the most expected wins"
-    ],
-    tags: ["Python", "Sports Analytics", "Statistics"],
-    links: []
-  },
-  {
-    title: "Startup Research & Memo Agent",
-    status: "planned",
-    blurb: "Give it a company name; it researches and writes an investment-style memo.",
-    details: [
-      "LLM agent with web research tools",
-      "Structured memo output"
-    ],
-    tags: ["AI Tooling", "Python", "Finance"],
-    links: []
-  }
-];
+// Add project objects here (same shape as before) and the Projects section reappears.
+const PROJECTS = [];
 
 const EXPERIENCE = [
   {

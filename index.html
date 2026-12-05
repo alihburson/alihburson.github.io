@@ -1,10 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Ali | Statistics &amp; CS</title>
 <meta name="description" content="Portfolio of Ali: statistics and computer science student building ML, sports analytics and prediction-market projects.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
 </head>
 <body>
@@ -13,11 +16,10 @@
 <header class="nav">
   <a href="#top" class="logo">ali<span>.</span></a>
   <nav>
-    <a href="#projects">Projects</a>
+    <a href="#projects" id="navProjects">Projects</a>
     <a href="#experience">Experience</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
-    <button id="theme" aria-label="Toggle theme">◐</button>
   </nav>
 </header>
 
@@ -27,17 +29,17 @@
     <h1>I build models that<br><span class="grad" id="typed">predict things.</span></h1>
     <p class="lead">Sports analytics, prediction markets and machine learning. I like questions where the data is messy and someone can check whether I was right.</p>
     <div class="cta">
-      <a class="btn primary" href="#projects">See projects</a>
+      <a class="btn primary" href="#projects" id="ctaMain">See projects</a>
       <a class="btn" href="resume.pdf" id="resumeLink">Resume</a>
     </div>
     <div class="stats">
-      <div><b>Python · R · Scala</b><span>daily drivers</span></div>
+      <div><b>SQL · Python</b><span>daily drivers</span></div>
       <div><b>ML + stats</b><span>modeling and inference</span></div>
       <div><b>Boulder, CO</b><span>available Jan 2027</span></div>
     </div>
   </section>
 
-  <section id="projects">
+  <section id="projects" hidden>
     <h2>Projects</h2>
     <p class="sub">Click a skill to filter. Click a card to expand it.</p>
     <div id="chips" class="chips"></div>
