@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ali | Statistics &amp; CS</title>
+<meta name="description" content="Portfolio of Ali: statistics and computer science student building ML, sports analytics and prediction-market projects.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="bg" aria-hidden="true"></canvas>
+
+<header class="nav">
+  <a href="#top" class="logo">ali<span>.</span></a>
+  <nav>
+    <a href="#projects">Projects</a>
+    <a href="#experience">Experience</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+    <button id="theme" aria-label="Toggle theme">◐</button>
+  </nav>
+</header>
+
+<main id="top">
+  <section class="hero">
+    <p class="eyebrow">Statistics + Computer Science · CU Boulder</p>
+    <h1>I build models that<br><span class="grad" id="typed">predict things.</span></h1>
+    <p class="lead">Sports analytics, prediction markets and machine learning. I like questions where the data is messy and someone can check whether I was right.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projects">See projects</a>
+      <a class="btn" href="resume.pdf" id="resumeLink">Resume</a>
+    </div>
+    <div class="stats">
+      <div><b>Python · R · Scala</b><span>daily drivers</span></div>
+      <div><b>ML + stats</b><span>modeling and inference</span></div>
+      <div><b>Boulder, CO</b><span>available Jan 2027</span></div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <p class="sub">Click a skill to filter. Click a card to expand it.</p>
+    <div id="chips" class="chips"></div>
+    <div id="grid" class="grid"></div>
+  </section>
+
+  <section id="experience">
+    <h2>Experience</h2>
+    <ol class="timeline" id="timeline"></ol>
+  </section>
+
+  <section id="about">
+    <h2>About</h2>
+    <div class="about">
+      <p>I'm finishing a statistics and computer science degree at CU Boulder, with my last semester abroad at Uppsala University in Sweden (econometrics, statistical machine learning, and a global economic history seminar).</p>
+      <p>Most of my side projects start from something I'm already obsessed with, like NFL and college basketball outcomes or how prediction markets price events, and turn into a pipeline I can test honestly: leakage checks, proper cross-validation, calibration.</p>
+      <p>Looking for data science, ML, and analyst roles in the Boulder/Denver area, starting January 2027.</p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="sub">The fastest way to reach me is email.</p>
+    <div class="links" id="contactLinks"></div>
+  </section>
+</main>
+
+<footer>© <span id="year"></span> Ali · built by hand, hosted on GitHub Pages</footer>
+
+<script src="data.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
